@@ -11,6 +11,7 @@ Python Resources
 
 Courses
 - [Complete Python Bootcamp](https://www.udemy.com/complete-python-bootcamp/)
+- [Intro to Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)
 - https://www.udemy.com/user/lazy-programmer/
 - [Deep Learning Prerequisites: The Numpy Stack in Python](https://www.udemy.com/deep-learning-prerequisites-the-numpy-stack-in-python/)
 - [Unsupervised Machine Learning Hidden Markov Models in Python](https://www.udemy.com/unsupervised-machine-learning-hidden-markov-models-in-python/)
@@ -20,4 +21,3 @@ Courses
 - [Unsupervised Deep Learning in Python](https://www.udemy.com/unsupervised-deep-learning-in-python/)
 - [Deep Learning: Recurrent Neural Networks in Python](https://www.udemy.com/deep-learning-recurrent-neural-networks-in-python/)
 - [Machine Learning Unsupervised](https://www.udacity.com/course/machine-learning-unsupervised-learning--ud741)
-- [Intro to Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)
