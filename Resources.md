@@ -10,6 +10,7 @@ Python Resources
 - [Pytest](https://github.com/pytest-dev/pytest/)
 
 Courses
+- [Complete Python Bootcamp](https://www.udemy.com/complete-python-bootcamp/)
 - https://www.udemy.com/user/lazy-programmer/
 - [Deep Learning Prerequisites: The Numpy Stack in Python](https://www.udemy.com/deep-learning-prerequisites-the-numpy-stack-in-python/)
 - [Unsupervised Machine Learning Hidden Markov Models in Python](https://www.udemy.com/unsupervised-machine-learning-hidden-markov-models-in-python/)
