@@ -2,4 +2,4 @@ This repo is dedicated to learning more about TensorFlow with Python and buildin
 
 ### Table of Contents
 
-- [Resources](/resources)
+- [Resources](/Resources)
