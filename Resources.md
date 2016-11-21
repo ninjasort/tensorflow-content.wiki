@@ -20,3 +20,4 @@ Courses
 - [Unsupervised Deep Learning in Python](https://www.udemy.com/unsupervised-deep-learning-in-python/)
 - [Deep Learning: Recurrent Neural Networks in Python](https://www.udemy.com/deep-learning-recurrent-neural-networks-in-python/)
 - [Machine Learning Unsupervised](https://www.udacity.com/course/machine-learning-unsupervised-learning--ud741)
+- [Intro to Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)
