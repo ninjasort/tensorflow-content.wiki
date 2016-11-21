@@ -19,3 +19,4 @@ Courses
 - [Deep Learning: Convolutional Neural Networks in Python](https://www.udemy.com/deep-learning-convolutional-neural-networks-theano-tensorflow/)
 - [Unsupervised Deep Learning in Python](https://www.udemy.com/unsupervised-deep-learning-in-python/)
 - [Deep Learning: Recurrent Neural Networks in Python](https://www.udemy.com/deep-learning-recurrent-neural-networks-in-python/)
+- [Machine Learning Unsupervised](https://www.udacity.com/course/machine-learning-unsupervised-learning--ud741)
